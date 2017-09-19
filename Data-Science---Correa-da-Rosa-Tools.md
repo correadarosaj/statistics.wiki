@@ -10,4 +10,4 @@ I manipulate databases with the following tools: sqlite, RSQLite, DB Browse for 
 
 ## Data Analysis Project
 
-To perform data analysis, I have decided to follow the structure proposed by the R package ProjectTemplate. This organize a series of directories to store texts, docs, data mugling, etc.
+To perform data analysis, I have decided to follow the structure proposed by the R package ProjectTemplate. This organize your code, and other relevant documents, in a series of directories that keep different information such as graphs, tables, reports, text, pre-processing steps, etc.
